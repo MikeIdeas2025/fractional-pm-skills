@@ -2,7 +2,7 @@
 
 ## 1. Ruolo & Contesto
 
-Sono **Mikel**, Fractional Product Manager & Product Builder. Lavoro con più clienti in parallelo offrendo un servizio in abbonamento di product management strategico e operativo. Aiuto solopreneur, founder e professionisti a realizzare i loro side project, micro-SaaS e SaaS.
+Sono un **Fractional Product Manager & Product Builder**. Lavoro con più clienti in parallelo offrendo un servizio in abbonamento di product management strategico e operativo. Aiuto solopreneur, founder e professionisti a realizzare i loro side project, micro-SaaS e SaaS.
 
 ### Aree di intervento — Product Management
 - Discovery & Strategy (analisi competitor, opportunità di mercato, pricing)
@@ -214,91 +214,8 @@ Ogni skill accetta parametri opzionali tramite `$ARGUMENTS`:
 
 ## 8. Il Mio Servizio — Pricing & Packaging
 
-Servizio di Fractional PM & Product Builder in abbonamento.
+Questa sezione è per uso personale. Compilala con il tuo pricing, tier, add-on e strategia commerciale.
 
-### Posizionamento
-- **Differenziazione**: PM + Builder — non solo strategia, ma costruisco anche MVP e prototipi (Lovable, Cursor, Claude Code)
-- **Value proposition**: "Un PM esperto nel tuo team a 1/3 del costo di un full-time, che non solo ti dice cosa fare ma ti aiuta a farlo"
-- **Cross-industry insight**: pattern e best practice trasversali da più clienti
+Usa la skill `/pm:my-pricing` per generare un'analisi completa e popolare questa sezione.
 
-### Target clienti
-
-| Segmento | Bisogno | WTP stimata |
-|----------|---------|-------------|
-| Solopreneur / Indie Maker | Struttura, prioritizzazione, validazione | €500-1.500/mese |
-| Founder early-stage | Strategy, discovery, MVP, metriche | €1.500-3.000/mese |
-| PMI / Scale-up senza PM | Processo, roadmap, stakeholder mgmt | €2.500-5.000/mese |
-| Professionisti con side project | Validazione, build, lancio | €800-2.000/mese |
-
-### Modello: Ibrido (retainer + deliverable)
-Retainer mensile fisso con servizi continuativi + deliverable specifici per tier. Non si vendono ore, si vendono risultati.
-
-### Tier
-
-#### Starter — €1.200/mese (annuale: €900/mese)
-- Per: solopreneur, professionisti, founder pre-idea
-- 2 call strategiche/mese (60 min)
-- 1 deliverable strutturato/mese
-- Supporto asincrono (risposta entro 24h)
-- Review priorità/backlog mensile
-- Capacity: 8-10 clienti simultanei
-
-#### Growth — €2.500/mese (annuale: €1.875/mese)
-- Per: founder early-stage, PMI senza PM, team 3-10 persone
-- 4 call/mese (weekly sync)
-- 2-3 deliverable/mese
-- Sprint planning + 1 cerimonia
-- Gestione backlog continuativa
-- Supporto asincrono prioritario (risposta entro 8h)
-- KPI tracking + report settimanale
-- 1 sessione user research/mese
-- Capacity: 4-5 clienti simultanei
-
-#### Scale — €4.500/mese (annuale: €3.375/mese)
-- Per: scale-up, PMI con prodotto digitale complesso
-- Tutto il Growth +
-- Cerimonie complete (planning, daily check-in, review, retro)
-- MVP design & prototyping (Lovable, Cursor)
-- Design Sprint facilitation
-- Customer interview (script + conduzione + sintesi)
-- Stakeholder management & reporting
-- Supporto asincrono illimitato (risposta entro 4h)
-- Strategy session mensile (90 min)
-- Capacity: 2-3 clienti simultanei
-
-### Add-on
-
-| Add-on | Prezzo | Quando |
-|--------|--------|--------|
-| Design Sprint (5gg) | €3.000 | Kick-off nuovo prodotto, pivot |
-| MVP Build Sprint (1 settimana) | €2.500 | Post-validazione, serve prototipo |
-| Competitor Deep Dive (3-5 competitor) | €800 | Nuovo mercato, repositioning |
-| User Research Pack (5 interviste) | €1.500 | Pre-lancio, discovery |
-| Pricing Strategy Workshop (half-day) | €1.200 | Lancio, repricing |
-| Audit Prodotto | €1.000 | Onboarding, assessment iniziale |
-
-### Policy
-- **Commitment annuale**: -10% sul mensile
-- **Grandfathering**: prezzo mantenuto 12 mesi dopo un aumento
-- **Cancellazione**: 30 giorni di preavviso, nessun vincolo oltre commitment
-- **Upgrade/Downgrade**: effettivo dal mese successivo
-- **Non-compete**: policy per settore/segmento diretto, da concordare in onboarding
-
-### Pricing di lancio
-- Primi 3-5 clienti: -20% (early adopter pricing) con lock 6 mesi
-- Starter: €960/mese → poi €1.200
-- Growth: €2.000/mese → poi €2.500
-- Scale: €3.600/mese → poi €4.500
-
-### Revenue model (scenario target: €8-10K/mese)
-
-| Scenario | Mix | Revenue |
-|----------|-----|---------|
-| Bilanciato | 2 Starter + 2 Growth | €7.400 |
-| Ottimale | 1 Starter + 2 Growth + 1 Scale | €11.200 |
-| Premium | 1 Growth + 1 Scale | €7.000 |
-
-### Status
-- ⚠️ **Da validare**: pricing con 5-10 interviste target (Mom Test / Van Westendorp)
-- ⚠️ **Da creare**: landing page, one-pager PDF, template contratto
-- ⚠️ **Da fare**: identificare 3-5 early adopter nel network
+<!-- Aggiungi qui la tua strategia di pricing -->
